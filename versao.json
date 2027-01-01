@@ -1,0 +1,4 @@
+{"versao": "v5.68", "casca": 2,
+ "base_v": "meio-v5.56", "base": "jogo_remendo_v5.56.pck", "remendo": "jogo_remendo_v5.68.pck",
+ "casca_android": "ArenaDasLendas.apk", "casca_windows": "ArenaDasLendas_windows.zip",
+ "anteriores": [{"versao": "v5.64", "base_v": "meio-v5.56", "base": "jogo_remendo_v5.56.pck", "remendo": "jogo_remendo_v5.64.pck"}, {"versao": "v5.66", "base_v": "meio-v5.56", "base": "jogo_remendo_v5.56.pck", "remendo": "jogo_remendo_v5.66.pck"}, {"versao": "v5.67", "base_v": "meio-v5.56", "base": "jogo_remendo_v5.56.pck", "remendo": "jogo_remendo_v5.67.pck"}]}

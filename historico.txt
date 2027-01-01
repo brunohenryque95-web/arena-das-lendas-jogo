@@ -1,0 +1,4 @@
+v5.64 v4.72 jogo_remendo_v5.64.pck v5.56
+v5.66 v4.72 jogo_remendo_v5.66.pck v5.56
+v5.67 v4.72 jogo_remendo_v5.67.pck v5.56
+v5.68 v4.72 jogo_remendo_v5.68.pck v5.56
